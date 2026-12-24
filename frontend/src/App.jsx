@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000/api";
+const API = "https://campus-event-backend-wbrw.onrender.com";
 
 function App() {
   const [events, setEvents] = useState([]);
